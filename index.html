@@ -147,9 +147,10 @@ input[type=text],textarea{width:100%;padding:11px;border-radius:9px;border:1px s
 </div></div>
 
 <div id="lb"><b>×</b><span class="lbn lbp" style="left:4px">‹</span><img alt=""><span class="lbn lbx" style="right:4px">›</span></div>
+<script src="config.js"></script>
 <script>
 // ====== ISI SETELAH DEPLOY GOOGLE APPS SCRIPT ======
-const SHEET_URL="";
+const SHEET_URL=window.SHEET_URL||"";
 // ===================================================
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
 const q=new URLSearchParams(location.search),hq=new URLSearchParams(location.hash.slice(1));
